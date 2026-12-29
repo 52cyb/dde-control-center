@@ -38,7 +38,6 @@ SoundWorker::SoundWorker(SoundModel *model, QObject *parent)
     , m_sound(nullptr)
     , m_waitInputReceiptTimer(new QTimer(this))
     , m_waitOutputReceiptTimer(new QTimer(this))
-    , m_mediaDevices(new QMediaDevices(this))
     , m_playAnimationTime(new QTimer(this))
 {
 #ifndef DCC_DISABLE_FEEDBACK
